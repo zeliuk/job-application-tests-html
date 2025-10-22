@@ -1,0 +1,60 @@
+@font-face {
+    font-family: 'Georgia';
+    font-style: normal;
+    font-weight: normal;
+    src: url('/src/fonts/georgia/georgia.woff') format('woff');
+}
+
+@font-face {
+    font-family: 'Georgia';
+    font-style: italic;
+    font-weight: normal;
+    src: url('/src/fonts/georgia/georgiai.woff') format('woff');
+}
+
+@font-face {
+    font-family: 'Georgia';
+    font-style: normal;
+    font-weight: bold;
+    src: url('/src/fonts/georgia/georgiab.woff') format('woff');
+}
+
+@font-face {
+    font-family: 'Georgia';
+    font-style: italic;
+    font-weight: bold;
+    src: url('/src/fonts/georgia/georgiaz.woff') format('woff');
+}
+
+@font-face {
+    font-family: 'Futura';
+    src: url('/src/fonts/futura/Futura-Bold.woff2') format('woff2'),
+        url('/src/fonts/futura/Futura-Bold.woff') format('woff');
+    font-weight: bold;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Futura';
+    src: url('/src/fonts/futura/Futura-MediumItalic.woff2') format('woff2'),
+        url('/src/fonts/futura/Futura-MediumItalic.woff') format('woff');
+    font-weight: 500;
+    font-style: italic;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Futura';
+    src: url('/src/fonts/futura/Futura-Medium.woff2') format('woff2'),
+        url('/src/fonts/futura/Futura-Medium.woff') format('woff');
+    font-weight: 500;
+    font-style: normal;
+    font-display: swap;
+}
+
+:root {
+    --fontFamilyGeorgia: 'Georgia', serif;
+    --fontFamilyFutura: 'Futura', sans-serif;
+}
+

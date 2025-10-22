@@ -3,7 +3,8 @@ const staticServer = require("static-server");
 const server = new staticServer({
 	rootPath: "./",
 	port: 3000,
-	open: true
+	host: "0.0.0.0",
+	open: false
 });
 
 server.start(function(){
